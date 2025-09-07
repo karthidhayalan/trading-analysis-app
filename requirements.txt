@@ -5,3 +5,4 @@ plotly
 ta
 breeze-connect
 python-dotenv
+yfinance

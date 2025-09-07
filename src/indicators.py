@@ -23,10 +23,7 @@ class TechnicalIndicators:
         """Calculate MACD"""
         macd_indicator = ta.trend.MACD(data, window_fast=fast, window_slow=slow, window_sign=signal)
         return {
-            'total_return': total_return,
-            'sharpe_ratio': sharpe_ratio,
-            'max_drawdown': max_drawdown,
-            'win_rate': win_rate,
-            'total_trades': total_trades,
-            'winning_trades': winning_trades
+            'macd': macd_indicator.macd(),
+            'macd_signal': macd_indicator.macd_signal(),
+            'macd_histogram': macd_indicator.macd_diff()
         }

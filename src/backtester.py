@@ -76,4 +76,11 @@ class BacktestEngine:
         total_trades = len(df[df['strategy_returns'] != 0])
         win_rate = winning_trades / total_trades if total_trades > 0 else 0
         
-        return none
+        return {
+            'total_return': total_return,
+            'sharpe_ratio': sharpe_ratio,
+            'max_drawdown': max_drawdown,
+            'win_rate': win_rate,
+            'total_trades': total_trades,
+            'winning_trades': winning_trades
+        }
